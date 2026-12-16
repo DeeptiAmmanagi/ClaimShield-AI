@@ -1,0 +1,42 @@
+﻿{
+  "policy_id": "CS-HEALTH-001",
+  "policy_name": "ClaimShield Secure Health Plan",
+  "insurer": "ClaimShield Demo Insurance",
+  "policy_type": "Individual Health Insurance",
+  "is_synthetic": true,
+  "currency": "INR",
+  "sum_insured": 500000,
+  "policy_period": {
+    "duration": "1 year",
+    "renewable": true
+  },
+  "coverage": {
+    "hospitalisation": true,
+    "pre_hospitalisation_days": 30,
+    "post_hospitalisation_days": 60,
+    "daycare_procedures": true,
+    "ambulance_cover": 2000
+  },
+  "waiting_periods": {
+    "initial_waiting_period_days": 30,
+    "pre_existing_disease_months": 24,
+    "specified_disease_months": 24
+  },
+  "financial_limits": {
+    "room_rent_limit_per_day": 5000,
+    "icu_limit_per_day": 10000,
+    "co_payment_percentage": 10,
+    "deductible": 0
+  },
+  "exclusions": [
+    "Cosmetic surgery unless medically necessary",
+    "Treatment for self-inflicted injuries",
+    "Non-medical consumables unless covered by an add-on"
+  ],
+  "claim_rules": {
+    "cashless_available": true,
+    "reimbursement_available": true,
+    "pre_authorisation_required_for_cashless": true,
+    "original_documents_required_for_reimbursement": true
+  }
+}
